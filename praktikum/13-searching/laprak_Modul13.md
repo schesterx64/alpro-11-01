@@ -196,6 +196,7 @@ func main() {
 Membuat program untuk mengatur penonton yang masuk ke auditorium pada sebuah konser. Agar tidak terjadi tabrakan, panitia memanggil satu penonton dari masing-masing sisi untuk masuk pertama kali, yaitu: 
 - Penonton kursi ganjil dengan nomor kursi terkecil;
 - Penonton kursi genap dengan nomor kursi terbesar. 
+
 Disinilah pencarian nilai ekstrem (_Find Min Max_) digunakan, yaitu untuk menentukan penonton kursi ganjil dengan nomor kursi terkecil, dan penonton kursi genap dengan nomor kursi terbesar.
 
 
