@@ -16,7 +16,7 @@ func main() {
 func minimum(T TabInt, n int) int {
 	var min, i int
 	min = T[0]
-	for i = 1; i < n; i++ {
+	for i = 0; i < n; i++ {
 		if T[i] < min {
 			min = T[i]
 		}
