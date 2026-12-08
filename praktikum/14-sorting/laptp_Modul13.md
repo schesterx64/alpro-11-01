@@ -133,4 +133,4 @@ func main() {
 #### Deskripsi
 Program untuk mengurutkan data peserta menggunakan metode _Selection Sort_ berdasarkan nilai akhir secara _descending_. Jika nilai sama, maka akan diurutkan berdasarkan durasi pengerjaan lebih cepat (_ascending_). Lalu program mencari peringkat seorang peserta berdasarkan ID menggunakan _Sequential Search_.
 ## Kesimpulan
-Kesimpulan dari tugas pendahuluan ini yaitu penerapan _searching_ dan _sorting_ pada sekumpuland data.
+Kesimpulan dari tugas pendahuluan ini yaitu penerapan _searching_ dan _sorting_ pada sekumpulan data.
